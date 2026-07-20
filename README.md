@@ -1,4 +1,12 @@
-![build](https://github.com/cla-assistant/github-action/workflows/build/badge.svg)
+> [!NOTE]
+> **fulgur-rs fork of [contributor-assistant/github-action](https://github.com/contributor-assistant/github-action) v2.6.1.**
+>
+> Upstream was archived (no longer maintained) on 2026-03-23 with its `action.yml` still targeting the Node 20 runtime, which GitHub Actions has deprecated. This fork carries the minimal diff needed to keep the action running on the runner-forced Node 24 runtime:
+>
+> - `action.yml`: `runs.using` bumped from `"node20"` to `"node24"` (no rebuild of `dist/index.js` — same JavaScript, newer Node runtime)
+> - This notice
+>
+> Used by [fulgur-rs/fulgur](https://github.com/fulgur-rs/fulgur) for its CLA workflow. Pin the branch by SHA if you want the same guarantees.![build](https://github.com/cla-assistant/github-action/workflows/build/badge.svg)
 
 # Handling CLAs and DCOs via GitHub Action
 
